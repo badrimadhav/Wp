@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<courses>
+    <course>
+        <title>Web Development</title>
+        <instructor>X</instructor>
+        <price>50</price>
+        <rating>4</rating>
+    </course>
+
+    <course>
+        <title>Python Programming</title>
+        <instructor>Y</instructor>
+        <price>40</price>
+        <rating>5</rating>
+    </course>
+
+    <course>
+        <title>Cyber Security</title>
+        <instructor>Z</instructor>
+        <price>60</price>
+        <rating>5</rating>
+    </course>
+</courses>
